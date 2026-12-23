@@ -8,3 +8,5 @@ Prototipo navegable con acceso restringido. `index.html` está cifrado: se abre 
 - La rama `v2-cifrado` conserva la versión anterior.
 
 No incluir en este repositorio claves, usuarios, versiones sin cifrar ni datos reales.
+
+- `v-comentarios/`: versión de prueba con botones de comentarios por sección (ID de sección, dictado por voz, envío a planilla). Cifrada, con acceso propio del equipo. Dirección: `…/mvd-no-formal/v-comentarios/`.
